@@ -20,7 +20,7 @@ npm install await-interaction-response
 yarn add await-interaction-response
 ```
 
-Next, add `awat interactionResponse()` to interactions that have a bad INP:
+Next, add `await interactionResponse()` to interactions that have a bad INP:
 
 ```tsx
 import interactionResponse from 'await-interaction-response';
